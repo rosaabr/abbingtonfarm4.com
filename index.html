@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbington</title>
+    <Style>
+      *{
+        margin:0;
+        border:0;
+        padding:0;
+        box-sizing:border-box
+      }
+      body{
+         font-family: 'Lucida Sans Regular' , 'Lucida Grande' ,'Lucida Sans Unicode' , sans-serif;
+      }
+      /* Styles the header with background, layout and spacing*/
+      header{
+        background-color: #4328ae;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 20px;
+        
+      }
+      header img{
+        width:150px;
+      }
+      nav{
+        width: 100%;
+      }
+      ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; /* Aligns items to the right */
+        gap: 50px; /* Adds spacing between items*/
+      }
+      li{
+        list-style-type: none
+      }
+
+      a{
+         text-decoration: none;
+         color:yellow;
+         font-size: 18px;
+         font-weight: bold;
+         padding-bottom: 20px;   
+        }
+      a:hover{
+        border-bottom: 2px solid rgb(218, 218, 93) ;
+        
+      }
+      footer img{
+       width:150px; 
+       text-align: left;
+    
+      }
+       
+      footer{
+        background-color:#4328ae;
+        padding: 30px;
+        
+      }  
+      .footer-content{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 50px;
+        color:yellow;
+        font-size: 18px;
+        line-height: 30px;
+
+      }
+      .footer-nav{
+        display:block;
+      }
+      .footer-nav ul{
+        display: block;
+
+      }
+      .footer-nav a{
+        font-weight: normal;
+      }
+      .footer-nav a:hover{
+        border-bottom: 0;
+      }
+      .hero img{
+        width: 100%;
+        height: 800px;
+        object-fit: cover;
+        display: block;
+      
+      }
+ 
+      
+            
+ 
+        .scroll-container {
+      width: 100%;
+      overflow: hidden;
+      background: #f0f0f0;
+    }
+
+    .image-strip {
+      display: flex;
+      animation: scroll 30s linear infinite;
+    }
+
+    .image-strip img {
+      width: 300px;
+      height: auto;
+      margin-right: 10px;
+      flex-shrink: 0;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+    
+        h1{
+            align-content: center;
+            color: purple;
+            margin-top: 100px;
+            text-align: center;
+
+        }
+      .note h2{
+        text-align: right;
+        background-color:wheat
+      }
+      .booking a{
+    color: purple;
+    padding-bottom: 5px;}
+
+     
+</style>
+    </head>
+<body>
+    <header>
+        <img id="logo" src="logo.jpg" alt="logo">                                                                                    
+    <nav>
+        <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+              
+                
+            
+        </ul>
+    </nav> 
+    </header>
+    <Main> 
+                    
+     <section class="hero">
+  <img src="trees-2900064_1280.jpg" alt="trees-2900064_1280">
+</section>
+    <section class="Our top">
+        <h1>welcome to the Abbington farm</h1>
+    </section>   
+       <section class="note">
+            <h2 id="quote">a place where fresh flavors, friendly animals, and unforgettable adventures await! Start your day with a hearty farm-style breakfast, savor a delicious homemade lunch, and explore the beauty of nature all around. Meet our charming farm animals,Whether you're here for the food, the fun, or the furry friends, there's something magical for everyone. Come experience the joy of farm life—you’re always welcome!</h2> 
+         <div class="scroll-container">
+    <div class="image-strip">
+    
+      <img src="sheep_vi.jpg"alt="sheep_vi">
+      <img src="border_collie.jpg"alt="border_collie">
+      <img src="brown-eggs-3217675_1280.jpg"alt="brown-eggs-3217675_1280">
+      <img src="cow_bl.jpg"alt="cow_bl">
+      <img src="coq_vis.jpg"alt="coq vis">
+      <img src="cereals-563796_1280.jpg"alt="cereals-563796_1280">
+      <img src="bread_and_lav.jpg"alt="bread_and_lav">
+      <img src="breakfast_tin.jpg"alt="breakfast_tin">
+      <img src="breakfast_2.jpg"alt="breakfast_2">
+      <img src="breakfast_yog.jpg"alt="breakfast_yog">
+      <img src="calf_mother.jpg" alt="calf_mother">
+      <img src="cream.jpg" alt="cream-4683135_1280.jpg">
+      <img src="donkey-6811284_1280.jpg" alt="donkey-6811284_1280">
+      <img src="horse.jpg"alt="horse">
+      <img src="ireland-1985088_1280.jpg" alt="ireland-1985088_1280">
+      <img src="kitten-1285341_1280.jpg" alt="kitten-1285341_1280">
+      <img src="oiseaux.jpg" alt="oiseaux">
+      <img src="pony-7898731_1280.jpg" alt="pony-7898731_1280">
+      <img src="scottish_cow.jpg" alt="scottish_cow">
+      <img src="milk-1385548_1280.jpg" alt="milk-1385548_1280">
+      <img src="ham-181667_1280.jpg" alt="ham-181667_1280">
+    </div>
+  </div>
+        </section>
+        
+
+<section class="booking">
+            <h1><a href="booking.html">BOOK NOW</a></h1>
+            
+        </section>
+    </Main>      
+    <footer>
+         <img id="logo" src="logo.jpg" alt="logo">
+      <div class="footer-content">
+        <div class="Adress">
+            <p>Abbington Farm</p>
+            <p>Abington</p>
+            <p>Biggar ML12 6RH</p>
+            <p></p>
+            <p>Phone:01864 502501</p>
+        </div>
+        <div class="Opening time">
+           <p>Mon-Sat:8am-5pm</p>
+           <p>Sun:9am-4.30pm</p>
+        </div>
+        <div class="Social">
+          
+            <p>Email</p>
+            <a href="mailto:AbbingtonFarm@gmail.com">AbbingtonFarm@gmail.com</a> 
+           
+        </div>
+        <div class="footer-nav">
+             <ul>
+                  <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">BOOKING</a></li>
+                <li><a href="booking.html">ABOUT US</a></li>
+              
+            </ul> 
+        </div> 
+      </div> 
+      </footer>
+</body>
+

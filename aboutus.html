@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbington</title>
+    
+    <Style>
+      *{
+        margin:0;
+        border:0;
+        padding:0;
+        box-sizing:border-box
+      }
+      body{
+         font-family: 'Lucida Sans Regular' , 'Lucida Grande' , 'Lucida Sans Unicode' , sans-serif;
+      }
+      /* Styles the header with background, layout and spacing*/
+      header{
+        background-color:#4328ae;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 20px;
+        
+      }
+      header img{
+        width:150px;
+      }
+      nav{
+        width: 100%;
+      }
+      ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; /* Aligns items to the right */
+        gap: 50px; /* Adds spacing between items*/
+      }
+      li{
+        list-style-type: none
+      }
+
+      a{
+         text-decoration: none;
+         color:yellow;
+         font-size: 18px;
+         font-weight: bold;
+         padding-bottom: 20px;   
+        }
+      a:hover{
+        border-bottom: 2px solid  rgb(218, 218, 93) ;
+      }
+      
+         
+        
+      .Hero img{
+         width: 100%;
+        height:500px;
+        object-fit: cover;
+        display: block;
+        
+
+      }
+       .Our p{
+        width: 50%;
+        margin: 0 auto;
+        line-height: 30px;
+        font-size: 18px;
+        text-align: justify;
+       }
+       .Our h1{
+        text-align: center;
+        color:purple;
+        padding: 50px;
+       }
+
+      .The{
+
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: center;
+      gap: 20px;
+      }
+      .The h1{
+        text-align: center;
+        color:purple;
+        padding: 60px;
+      }
+      .The img{
+        width: 100%;
+        height: 700px;
+        object-fit: cover;
+        display: block;
+      
+      }
+      .staff-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  text-align: center;
+  padding:30px;
+  padding-right: 100px;
+  transition: transform 0.3s ease;
+  
+}
+ 
+.staff-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.staff-card:hover {
+  transform: translateY(-10px);
+ 
+}
+
+.staff-card p {
+  margin: 10px 0;
+  color: #555;
+}
+.booking a{
+    color: purple;
+    padding-bottom: 5px;
+    
+    
+}
+.booking a:hover {
+    border-bottom: 2px solid rgb(24, 5, 24) ;
+}
+.booking h1{
+  text-align: center;
+}
+      footer{
+        background-color:#4328ae;
+        padding: 30px;
+      }  
+      .footer-content{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        padding: 50px;
+        color:yellow;
+        font-size: 18px;
+        line-height: 30px;
+
+      }
+      .footer-nav{
+        display:block;
+      }
+      .footer-nav ul{
+        display: block;
+
+      }
+      .footer-nav a{
+        font-weight: normal;
+      }
+      .footer-nav a:hover{
+        border-bottom: 0;
+      }
+      footer img{
+        width: 150px;
+      }
+      
+    </Style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="logo">
+    <nav>
+        <ul>
+               <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+        </ul>
+    </nav> 
+    </header>
+    <Main>
+        <section class="Hero">
+            <img src="Our_farm.jpg" alt=" Our_farm">
+        </section>
+        <section class="Our">
+            <h1>A Farm Full of Life, Flavor, and Friendship! </h1>
+            <p id="quote"> Welcome to our vibrant farm—a place where nature, community, and charm come together. Enjoy delicious homemade treats at our cozy café, meet friendly farm animals, and join in fun outdoor activities for all ages. Say hello to our warm-hearted team, and don’t miss cuddles with our beloved cat Violette and playful dog Kinder. It’s more than a visit—it’s a countryside experience you’ll never forget! </p>
+        </section>
+        <section class="The">
+            <h1>MEET THE STAFF</h1>
+            <img src="dog_cat_love.jpg" alt="dog_cat_love">
+            <div class="staff-card">
+        <img src="waitress.jpg" alt="Waitress">
+        <h2>Claire Jack</h2>
+        <p>welcoming you with a smile</p>
+        <p> Friendly, attentive, and full of countryside charm—our waitress brings warmth to every table she serves. Whether you're stopping by for a hearty farm-fresh meal or a cozy cup of coffee, she’s here to make your visit feel like home. With a passion for hospitality and a love for local flavors, she’s the heart of your café experience!</p>
+      </div>
+
+      <div class="staff-card">
+        <img src="chef.jpg" alt="chef">
+        <h2> Lilia Elliot</h2>
+        <p>Our chef</p>
+        <p>At the center of our farm café is a passionate chef who transforms fresh, local ingredients into delicious, seasonal dishes. With a love for rustic flavors and farm-to-table cooking, every plate reflects the warmth and authenticity of countryside living. Come taste the care, creativity, and culinary magic that make our café truly special! </p>
+      </div>
+      <div class="staff-card">
+        <img src="administrator.jpg" alt="administrator">
+        <h2> Marion Hunter</h2>
+        <p>Centre Administrator</p>
+        <p>Responsible for: Making bookings and administration duties</p>
+      </div>
+      <div class="staff-card">
+        <img src="worker.jpg" alt="worker">
+        <h2>Paul Jack</h2>
+        <p>Our dedicated worker</p>
+        <p> Hardworking, knowledgeable, and deeply connected to the land—our farm worker ensures everything runs smoothly from sunrise to sunset. Whether tending crops, caring for animals, or maintaining the grounds, their hands-on expertise brings life to the farm. With a spirit of resilience and pride in every task, they’re the unsung hero behind your farm experience. </p>
+      </div>
+        </section>
+<section class="booking">
+              <h1><a href="booking.html">BOOK NOW</a></h1>
+            
+        </section>
+    </Main>
+    <footer>
+       <img src="logo.jpg" alt="logo">
+      <div class="footer-content">
+        <div class="Adress">
+             <p>Abbington Farm</p>
+            <p>Abington</p>
+            <p>Biggar ML12 6RH</p>
+            <p></p>
+            <p>Phone:01864 502501</p>
+        </div>
+        <div class="Opening Time">
+            <p>Opening time:</p>
+           <p>Mon-Sat:8am-5pm</p>
+           <p>Sun:9am-4.30pm</p>
+           
+        </div>
+        <div class="Social">
+            <a href=""></a>
+            <p>Email:</p>
+             <a href="mailto:AbbingtonFarm@gmail.com">AbbingtonFarm@gmail.com</a>
+          
+        </div>
+        <div class="footer-nav">
+             <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+            </ul> 
+        </div>  
+        </div>
+        </footer>
+</body>
+

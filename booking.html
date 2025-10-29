@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbington</title>
+   
+    <Style>
+      *{
+        margin:0;
+        border:0;
+        padding:0;
+        box-sizing:border-box
+      }
+      body{
+         font-family: 'Lucida Sans Regular' , 'Lucida Grande' , 'Lucida Sans Unicode' , sans-serif ;
+      }
+      /* Styles the header with background, layout and spacing*/
+      header{
+        background-color:#4328ae;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 20px;
+        
+      }
+      header img{
+        width:150px;
+      }
+      nav{
+        width: 100%;
+      }
+      ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; /* Aligns items to the right */
+        gap: 50px; /* Adds spacing between items*/
+      }
+      li{
+        list-style-type: none
+      }
+
+      a{
+         text-decoration: none;
+         color:yellow;
+         font-size: 18px;
+         font-weight: bold;
+         padding-bottom: 20px;   
+        }
+      a:hover{
+        border-bottom: 2px solid  rgb(218, 218, 93) ;
+      }
+       
+       .Hero img{
+        width: 100%;
+        height: 900px;
+        object-fit: cover;
+        display: block;
+       }
+      
+
+      h1 {
+  background-color: purple;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+}
+.book {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.booking-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.booking-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.booking-form button {
+  background-color: rgb(238, 18, 238);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.booking-form button:hover {
+  background-color:purple;
+}
+  
+table {
+  border-collapse: collapse;
+  width: 60%;
+  margin: 20px auto;
+}
+
+td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+       
+
+        
+ 
+      footer{
+        background-color:#4328ae;
+        padding: 30px;
+      }  
+      .footer-content{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        padding: 50px;
+        color:yellow;
+        font-size: 18px;
+        line-height: 30px;
+
+      }
+      .footer-nav{
+        display:block;
+      }
+      .footer-nav ul{
+        display: block;
+
+      }
+      .footer-nav a{
+        font-weight: normal;
+      }
+      .footer-nav a:hover{
+        border-bottom: 0;
+      }
+      footer img{
+        width: 150px;
+      }
+      h2{
+        text text-align: right;
+      }
+      
+      .thank-you-container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 500px;
+}
+
+.thank-you-container h1 {
+  color: #4328ae;
+  margin-bottom: 20px;
+}
+
+.thank-you-container p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.home-button {
+  text-decoration: none;
+  background-color: #4328ae;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.home-button:hover {
+  background-color: #341f8c;
+}
+    </Style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="logo">
+    <nav>
+        <ul>
+               <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+        </ul>
+    </nav> 
+    </header>
+    <Main>
+        <section class="Hero">
+            <img src="horse.jpg" alt="horse">
+        </section>
+        <h1>Book Your Appointment</h1>
+        <section class="book">
+        <form class="booking-form">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="date">Select Date:</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="time">Select Time:</label>
+      <input type="time" id="time" name="time" required>
+
+
+       
+       <label for="person">Select number of persons:</label>
+      <input type="number" id="person" name="person" required>
+      </select>
+
+      
+      <button type="submit">Book Now</button>
+    </form>
+        </section>
+        <h2>Prices of booking</h2>
+      <table>
+  <tr>
+    <td>number of table</td>
+    <td>price</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>30 £</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>50 £</td>
+    
+  </tr>
+</table>   
+  <div class="thank-you-container">
+    <h1>Thank You for Your Booking!</h1>
+    <p>We're excited to welcome you to Abbington Farm. A confirmation email has been sent to you.</p>
+    <a href="index.html" class="home-button">Back to Home</a>
+  </div>
+    </Main>
+    <footer>
+       <img src="logo.jpg" alt="logo">
+      <div class="footer-content">
+        <div class="Adress">
+             <p>Abbington Farm</p>
+            <p>Abington</p>
+            <p>Biggar ML12 6RH</p>
+            <p></p>
+            <p>Phone:01864 502501</p>
+        </div>
+        <div class="Opening Time">
+            <p>Opening time:</p>
+           <p>Mon-Sat:8am-5pm</p>
+           <p>Sun:9am-4.30pm</p>
+           
+        </div>
+        <div class="Social">
+            <a href=""></a>
+            <p>Email:</p>
+             <a href="mailto:AbbingtonFarm@gmail.com">AbbingtonFarm@gmail.com</a>
+            
+        </div>
+        <div class="footer-nav">
+             <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+            </ul> 
+        </div>  
+        </div>
+        </footer>
+</body>
+

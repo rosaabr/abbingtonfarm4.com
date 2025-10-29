@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbington</title>
+     
+    <Style>
+      *{
+        margin:0;
+        border:0;
+        padding:0;
+        box-sizing:border-box
+      }
+      body{
+         font-family: 'Lucida Sans Regular' , 'Lucida Grande' ,'Lucida Sans Unicode' ,sans-serif ;
+      }
+      /* Styles the header with background, layout and spacing*/
+      header{
+        background-color:#4328ae;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 20px;
+        
+      }
+      header img{
+        width:150px;
+      }
+      nav{
+        width: 100%;
+      }
+      ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; /* Aligns items to the right */
+        gap: 50px; /* Adds spacing between items*/
+      }
+      li{
+        list-style-type: none
+      }
+
+      a{
+         text-decoration: none;
+         color:yellow;
+         font-size: 18px;
+         font-weight: bold;
+         padding-bottom: 20px;   
+        }
+      a:hover{
+        border-bottom: 2px solid rgb(218, 218, 93) ;
+      }
+      
+    .video-container {
+      max-width: 800px;
+      margin: auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+   .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .gallery-item {
+      text-align: center;
+      background-color: #fff;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #333;
+    }    
+.booking a{
+    color: purple;
+    padding-bottom: 5px;
+    
+    
+}
+.booking a:hover {
+    border-bottom: 2px solid rgb(24, 5, 24) ;
+}
+.booking h1{
+  text-align: center;
+}
+.menu a{
+    color: purple;
+    padding-bottom: 5px;
+    
+    
+}
+.menu a:hover {
+    border-bottom: 2px solid rgb(24, 5, 24) ;
+}
+.menu h1{
+  text-align: center;
+}
+
+.menu-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.menu-section {
+  margin-top: 20px;
+}
+
+.menu-section h3 {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px dashed #aaa;
+  font-size: 16px;
+}
+td:last-child {
+  text-align: right;
+}
+
+/* Print styling */
+@media print {
+  body {
+    background: none;
+    color: black;
+  }
+
+  .menu-container {
+    border: none;
+  }
+}
+      footer{
+        background-color:#4328ae;
+        padding: 30px;
+      }  
+      .footer-content{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        padding: 50px;
+        color:yellow;
+        font-size: 18px;
+        line-height: 30px;
+
+      }
+      .footer-nav{
+        display:block;
+      }
+      .footer-nav ul{
+        display: block;
+
+      }
+      .footer-nav a{
+        font-weight: normal;
+      }
+      .footer-nav a:hover{
+        border-bottom: 0;
+      }
+      footer img{
+        width: 150px;
+      }
+      
+    </Style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="logo">
+    <nav>
+        <ul>
+               <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+        </ul>
+    </nav> 
+    </header>
+    <Main> 
+        <div class="video-container">
+    <video autoplay>
+      <source src="cafee.mp4" type="video/mp4">
+    </video>
+  </div>
+        <h1 style="text-align:center;">Our Cafe</h1>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="georgian-eggs-2786311_1280.jpg" alt="georgian-eggs-2786311_1280">
+      <div class="caption"> A hearty and versatile dish featuring farm-fresh eggs cooked to perfection — it’s a protein-rich meal that’s simple, satisfying, and full of flavor. </div>
+    </div>
+    <div class="gallery-item">
+      <img src="breakfast.jpg" alt="breakfast">
+      <div class="caption"> The first meal of the day, breakfast fuels your morning with energy and nourishment. Often featuring eggs, toast, fruit, or cereal, it’s a comforting ritual that kickstarts metabolism and sets the tone for a productive day. </div>
+    </div>
+    <div class="gallery-item">
+      <img src="bread-8535650_1280.jpg" alt="bread-8535650_1280">
+      <div class="caption"> A savory loaf infused with aromatic herbs and melted cheese, offering a golden crust and soft, flavorful crumb. Perfect as a side, snack, or base for sandwiches — it’s comfort food with a gourmet twist.</div> 
+    </div>    
+      <div class="gallery-item">
+      <img src="coffe_and_cake.jpg" alt="coffe_and_cake">
+      <div class="caption"> Savor the perfect pairing — our homemade cake served alongside a warm cup of coffee or soothing tea. A delightful treat that blends rich flavor with cozy comfort, ideal for relaxing moments or friendly gatherings. </div>
+    </div>
+    <div class="gallery-item">
+      <img src="salad.jpg" alt="salad"> 
+      <div class="caption">Crisp, colorful, and packed with flavor — our salads are made with farm-fresh vegetables, vibrant herbs, and delicious dressings. Whether light and refreshing or hearty and wholesome, each bowl is a celebration of seasonal goodness.</div>
+    </div>
+  </div>
+  <section class="menu">
+  <h1><a href=" https://pixabay.com/photos/french-restaurant-terrace-cafe-924897/">THE MENUE 2</a></h1>
+  </section>
+  <div class="menu-container">
+    <h1>Sunny Side Café</h1>
+    <h2>Menu 1</h2>
+
+    <section class="menu-section">
+      <h3>Coffee & Tea</h3>
+      <table>
+        <tr><td>Espresso</td><td>£2.50</td></tr>
+        <tr><td>Cappuccino</td><td>£3.00</td></tr>
+        <tr><td>Herbal Tea</td><td>£2.20</td></tr>
+      </table>
+    </section>
+
+    <section class="menu-section">
+      <h3>Breakfast</h3>
+      <table>
+        <tr><td>Avocado Toast</td><td>£4.50</td></tr>
+        <tr><td>Full English</td><td>£6.00</td></tr>
+        <tr><td>georgian-eggs</td><td>£5.00</td></tr>
+      </table>
+    </section>
+
+    <section class="menu-section">
+      <h3>Pastries</h3>
+      <table>
+        <tr><td>Croissant</td><td>£2.00</td></tr>
+        <tr><td>Muffin</td><td>£2.50</td></tr>
+        <tr><td>cake</td><td>£2.80</td></tr>
+      </table>
+     </section>
+  </div> 
+             <section class="booking">
+              <h1><a href="booking.html">BOOK NOW</a></h1>
+               
+            
+        </section>
+    </Main>
+    <footer>
+       <img src="logo.jpg" alt="logo">
+      <div class="footer-content">
+        <div class="Adress">
+             <p>Abbington Farm</p>
+            <p>Abington</p>
+            <p>Biggar ML12 6RH</p>
+            <p></p>
+            <p>Phone:01864 502501</p>
+        </div>
+        <div class="Opening Time">
+            <p>Opening time:</p>
+           <p>Mon-Sat:8am-5pm</p>
+           <p>Sun:9am-4.30pm</p>
+           
+        </div>
+        <div class="Social">
+            <a href=""></a>
+            <p>Email:</p>
+            <a href="mailto:AbbingtonFarm@gmail.com">AbbingtonFarm@gmail.com</a> 
+            
+        </div>
+        <div class="footer-nav">
+             <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+            </ul> 
+        </div> 
+      </div> 
+        </footer>
+</body>
+

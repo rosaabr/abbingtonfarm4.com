@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbington</title>
+    
+    <Style>
+      *{
+        margin:0;
+        border:0;
+        padding:0;
+        box-sizing:border-box
+      }
+      body{
+         font-family: 'Lucida Sans Regular' , 'Lucida Grande' , 'Lucida Sans Unicode' , sans-serif ;
+      }
+      /* Styles the header with background, layout and spacing*/
+      header{
+        background-color:#4328ae;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 20px;
+        
+      }
+      header img{
+        width:150px;
+      }
+      nav{
+        width: 100%;
+      }
+      ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; /* Aligns items to the right */
+        gap: 50px; /* Adds spacing between items*/
+      }
+      li{
+        list-style-type: none
+      }
+
+      a{
+         text-decoration: none;
+         color:yellow;
+         font-size: 18px;
+         font-weight: bold;
+         padding-bottom: 20px;   
+        }
+      a:hover{
+        border-bottom: 2px solid rgb(218, 218, 93)  ;
+      }
+      
+     .video-container {
+      max-width: 800px;
+      margin: auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+      .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .gallery-item {
+      text-align: center;
+      background-color: #fff;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #333;
+    }   
+.booking a{
+    color: purple;
+    padding-bottom: 5px;
+    
+    
+}
+.booking a:hover {
+    border-bottom: 2px solid rgb(24, 5, 24) ;
+}
+.booking h1{
+  text-align: center;
+}
+      footer{
+        background-color:#4328ae;
+        padding: 30px;
+      }  
+      .footer-content{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        padding: 50px;
+        color:yellow;
+        font-size: 18px;
+        line-height: 30px;
+
+      }
+      .footer-nav{
+        display:block;
+      }
+      .footer-nav ul{
+        display: block;
+
+      }
+      .footer-nav a{
+        font-weight: normal;
+      }
+      .footer-nav a:hover{
+        border-bottom: 0;
+      }
+      footer img{
+        width: 150px;
+      }
+      
+    </Style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="logo">
+    <nav>
+        <ul>
+               <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+        </ul>
+    </nav> 
+    </header>
+    <Main> 
+        <div class="video-container">
+    <video autoplay>
+      <source src="farm_ac.mp4" type="video/mp4">
+    </video>
+  </div>
+        <h1 style="text-align:center;">Our ACTIVITIES</h1>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="girl_and_poney.jpg" alt="girl_and_poney">
+      <div class="caption">Step into a world of gentle hooves and friendly faces—our ponies are waiting to meet you! Whether you're looking for a peaceful countryside escape or a fun family outing, visiting ponies at the farm offers unforgettable moments of connection, laughter, and learning. Come pet, feed, and even ride these lovable companions in a safe and welcoming environment. Perfect for all ages—let the magic of ponies brighten your day!  </div>
+    </div>
+    <div class="gallery-item">
+      <img src="biberon.jpg" alt="biberon">
+      <div class="caption">Step into the heart of the countryside and experience life on the farm—where animals roam, graze, and play just as nature intended. From curious goats to clucking hens and gentle cows, you'll get up close with a variety of friendly creatures in their everyday environment. It's a perfect way to learn, connect, and enjoy the simple joys of rural life. Come say hello—they're waiting for you!  </div>
+    </div>
+    <div class="gallery-item">
+      <img src="bike.jpg" alt="bike">
+      <div class="caption"> Discover the perfect blend of nature and fun with a visit to the farm—where scenic bike trails wind through fields, past grazing animals, and under open skies. Whether you're cycling solo or with family, enjoy fresh air, gentle terrain, and plenty of stops to meet friendly farm animals along the way. It’s an active, joyful escape into the countryside! </div>
+    </div>
+    <div class="gallery-item">
+      <img src="easter-4143537_1280.jpg" alt="easter-4143537_1280">
+      <div class="caption"> Experience the simple joy of collecting eggs straight from the coop! Wander through the farm, meet the hens, and gather freshly laid eggs in a hands-on activity that’s perfect for all ages. It’s a delightful way to connect with nature, learn about sustainable living, and take home a taste of the countryside.</div>
+    </div>
+      <div class="gallery-item">
+      <img src="pick.jpg" alt="pick">
+      <div class="caption">Enjoy a hands-on harvest experience as you stroll through orchards and berry patches, picking ripe, juicy fruits straight from the source. Whether it's apples, strawberries, or plums, there's nothing like the taste of fruit you've gathered yourself. A fun, flavorful outing for all ages—come savor the season!</div> 
+  </div>
+  </div>
+<section class="booking">
+              <h1><a href="booking.html">BOOK NOW</a></h1>
+            
+        </section>
+    </Main>
+    <footer>
+       <img src="logo.jpg" alt="logo">
+      <div class="footer-content">
+        <div class="Adress">
+             <p>Abbington Farm</p>
+            <p>Abington</p>
+            <p>Biggar ML12 6RH</p>
+            <p></p>
+            <p>Phone:01864 502501</p>
+        </div>
+        <div class="Opening Time">
+            <p>Opening time:</p>
+           <p>Mon-Sat:8am-5pm</p>
+           <p>Sun:9am-4.30pm</p>
+           
+        </div>
+        <div class="Social">
+            <a href=""></a>
+            <p>Email:</p>
+             <a href="mailto:AbbingtonFarm@gmail.com">AbbingtonFarm@gmail.com</a>
+            
+        </div>
+        <div class="footer-nav">
+             <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+            </ul> 
+        </div> 
+      </div> 
+        </footer>
+</body>
+

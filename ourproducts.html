@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbington</title>
+     
+    <Style>
+      *{
+        margin:0;
+        border:0;
+        padding:0;
+        box-sizing:border-box
+      }
+      body{
+         font-family: 'Lucida Sans Regular' , 'Lucida Grande', 'Lucida Sans Unicode' , sans-serif ;
+      }
+      /* Styles the header with background, layout and spacing*/
+      header{
+        background-color:#4328ae;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 20px;
+        
+      }
+      header img{
+        width:150px;
+      }
+      nav{
+        width: 100%;
+      }
+      ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; /* Aligns items to the right */
+        gap: 50px; /* Adds spacing between items*/
+      }
+      li{
+        list-style-type: none
+      }
+
+      a{
+         text-decoration: none;
+         color:yellow;
+         font-size: 18px;
+         font-weight: bold;
+         padding-bottom: 20px;   
+        }
+      a:hover{
+        border-bottom: 2px solid rgb(218, 218, 93)  ;
+      }
+      .video-container {
+      max-width: 800px;
+      margin: auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+      .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .gallery-item {
+      text-align: center;
+      background-color: #fff;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #333;
+    }
+        
+.booking a{
+    color: purple;
+    padding-bottom: 5px;
+    
+    
+}
+.booking a:hover {
+    border-bottom: 2px solid rgb(24, 5, 24) ;
+}
+.booking h1{
+  text-align: center;
+}
+      footer{
+        background-color:#4328ae;
+        padding: 30px;
+      }  
+      .footer-content{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        padding: 50px;
+        color:yellow;
+        font-size: 18px;
+        line-height: 30px;
+
+      }
+      .footer-nav{
+        display:block;
+      }
+      .footer-nav ul{
+        display: block;
+
+      }
+      .footer-nav a{
+        font-weight: normal;
+      }
+      .footer-nav a:hover{
+        border-bottom: 0;
+      }
+      footer img{
+        width: 150px;
+      }
+      
+    </Style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="logo">
+    <nav>
+        <ul>
+               <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+        </ul>
+    </nav> 
+    </header>
+    <Main> 
+        <div class="video-container">
+    <video autoplay>
+      <source src="cheese.mp4" type="video/mp4">
+    </video>
+  </div>
+        <h1 style="text-align:center;">Our Products</h1>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="our_cheese.jpg" alt="our_cheese">
+      <div class="caption">Crafted with fresh milk from pasture-raised cows, this artisanal farm cheese boasts a creamy texture and rich, tangy flavor. Aged naturally to enhance its depth, it's perfect for pairing with rustic bread, fruits, or wine. Handmade in small batches for authentic taste and quality. </div>
+    </div>
+    <div class="gallery-item">
+      <img src="berries-5428544_1280.jpg" alt="berries-5428544_1280">
+      <div class="caption">Made from fresh, locally sourced milk, this creamy farm yogurt offers a smooth texture and naturally tangy flavor. Rich in probiotics and free from artificial additives, it's a wholesome choice for breakfast, snacks, or cooking. Enjoy it plain or with fruit and honey for a nourishing treat. </div>
+    </div>
+    <div class="gallery-item">
+      <img src="eggs_in_field.jpg" alt="eggs_in_field">
+      <div class="caption">Collected daily from free-range hens, these farm eggs are rich in flavor with vibrant yolks and sturdy shells. Naturally nutritious and perfect for baking, cooking, or enjoying on their own — a wholesome staple straight from the countryside. </div>
+    </div>
+    <div class="gallery-item">
+      <img src="milk_field.jpg" alt="milk_field">
+      <div class="caption">Sourced daily from pasture-raised cows, this farm milk is rich, creamy, and naturally nutritious. Free from additives and gently pasteurized, it delivers pure dairy goodness — perfect for drinking, cooking, or adding to your morning cereal. </div>
+    </div>
+    <div class="gallery-item">
+      <img src="cake.jpg" alt="cake">
+      <div class="caption">Baked with love using simple, wholesome ingredients, this homemade cake is soft, moist, and full of comforting flavor. Perfect for celebrations or cozy afternoons, it brings the warmth of a home kitchen to every bite. </div>
+    </div>
+  </div>
+
+<section class="booking">
+              <h1><a href="booking.html">BOOK NOW</a></h1>
+            
+        </section>
+    </Main>
+    <footer>
+       <img src="logo.jpg" alt="logo">
+      <div class="footer-content">
+        <div class="Adress">
+             <p>Abbington Farm</p>
+            <p>Abington</p>
+            <p>Biggar ML12 6RH</p>
+            <p></p>
+            <p>Phone:01864 502501</p>
+        </div>
+        <div class="Opening Time">
+            <p>Opening time:</p>
+           <p>Mon-Sat:8am-5pm</p>
+           <p>Sun:9am-4.30pm</p>
+           
+        </div>
+        <div class="Social">
+            <a href=""></a>
+            <p>Email:</p>
+             <a href="mailto:AbbingtonFarm@gmail.com">AbbingtonFarm@gmail.com</a>
+             
+        </div>
+        <div class="footer-nav">
+             <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourproducts.html">OUR PRODUCTS</a></li>
+                <li><a href="farmactivities.html">FARM ACTIVITIES</a></li>
+                <li><a href="ourcafe.html">OUR CAFE</a></li>
+                <li><a href="contactus.html">CONTACT US</a></li>
+                <li><a href="booking.html">BOOKING</a></li>
+            </ul> 
+        </div> 
+        </div> 
+        </footer>
+</body>
+
